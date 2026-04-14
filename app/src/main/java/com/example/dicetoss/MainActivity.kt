@@ -85,7 +85,7 @@ fun DiceTossGame(modifier: Modifier = Modifier) {
             text = "Dice Toss Game",
             fontSize = 30.sp,
             fontWeight = FontWeight.Bold,
-            color = Color.Magenta
+            color = Color.Blue
         )
         //Add vertical space
         Spacer(modifier = Modifier.height(20.dp))
@@ -204,10 +204,13 @@ fun DiceTossGame(modifier: Modifier = Modifier) {
 @Preview
 @Composable
 fun DiceTossApp() {
-
+    //Load the image from the drawables folder
     Image(painter = painterResource(R.drawable.pic),
+        //Content discription is null because is for decoration
         contentDescription = null,
+        //Make the image fill the sctreen
         modifier = Modifier.fillMaxSize(),
+        //crop the image so it fills the screen without streching
         contentScale = ContentScale.Crop
     )
 
